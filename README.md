@@ -1,11 +1,19 @@
 # isibeni/homebrew-tap
 
-Homebrew tap for [GifPaste](https://github.com/isibeni/gifpaste).
+Homebrew tap for my macOS apps.
+
+## Install
 
 ```bash
-brew install isibeni/tap/gifpaste
+brew install isibeni/tap/<cask>
 ```
 
 Update with `brew upgrade`.
 
-`Casks/gifpaste.rb` is updated automatically by the GifPaste release workflow.
+## Casks
+
+| Cask | Description |
+|---|---|
+| [gifpaste](https://github.com/isibeni/gifpaste) | Menu bar GIPHY search that pastes the GIF at the cursor |
+
+Casks are updated automatically by each app's release workflow.
