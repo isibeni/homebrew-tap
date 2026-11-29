@@ -1,7 +1,7 @@
 cask "gifpaste" do
-  version "0.1.0"
+  version "0.1.1"
   # Replaced with the real checksum by the gifpaste release workflow.
-  sha256 "33184942bfb64cd08331d56f2a50ca5780da403b2b6bb56ec1a49239ba6cfde6"
+  sha256 "745824908693299b6f4cf5ea5b36df7808abcab7707ece6fdb395b4b8ab64e82"
 
   url "https://github.com/isibeni/gifpaste/releases/download/v#{version}/GifPaste-#{version}.zip"
   name "GifPaste"
